@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvSaldo" type="id">tvSaldo</item>
+    <item name="etMonto" type="id">etMonto</item>
+    <item name="idHistorial" type="id">idHistorial</item>
+</resources>
